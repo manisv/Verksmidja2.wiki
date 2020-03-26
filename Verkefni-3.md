@@ -1,1 +1,19 @@
-Verkefni 3
+3.1
+1. character lcd er gott til þess að display-a texta og litlar myndir en graphical er gott að display-a teikningar
+2. leyfir notandanum að skipta á milli instruction mode eða the character mode
+3.
+4. þú getur birt 1602 stafi
+5. 
+3.2
+1. Hreyfing skref mótorsins er stigvaxandi og feedback control á dc motor er hraðari en á skref mótor
+2. Servo motor er með 3 víra sem fara í Power, Ground og control en dc motor fer í Power og Ground
+3. með því að setja + í + og - í - sem lætur það snúast í eina átt og - í + og + í - sem snýr því í hina áttina
+4. Transistor getur annað hvort verið aplifier eða switch
+5. PNP transistor kveikir á sér þegar það er enginn straumur við grunn transistorin og NPN kveikir á sér þegar það er straumur við grunnin
+3.3
+1. það er notað til þess að keya inductive loads eins og relays, solenoids, DC og bipolar stepping mótora
+2. D í L293D þýðir að það er me innra diode í því en L293 er ekki með D sem þýðir að það þarf diode
+
+1. Brushed DC Motor eru notaðir í leikföngum og sem síma buzzers vegna þess að þeir eru léttir, kosta ekki mikið og gera hljóð
+2. Brushless DC motor eru notaðir í disk drives og tölvu viftum útaf þeir eru hljóðláttir og hæfir fyrir það
+3. Stepper motor eru notaði í 3d prentara og venjulega prentara vegna að þeir nákvemir í öllu
