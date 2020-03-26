@@ -12,6 +12,9 @@
 4. Transistor getur annað hvort verið aplifier eða switch
 5. PNP transistor kveikir á sér þegar það er enginn straumur við grunn transistorin og NPN kveikir á sér þegar það er straumur við grunnin
 
+1. Það þarf ekki til að keyra motor en það er til þess að stjórna hraðanum
+2. Svo að motorin springur ekki
+
 3.3
 1. það er notað til þess að keya inductive loads eins og relays, solenoids, DC og bipolar stepping mótora
 2. D í L293D þýðir að það er me innra diode í því en L293 er ekki með D sem þýðir að það þarf diode
