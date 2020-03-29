@@ -13,6 +13,7 @@
 * 3. með því að setja + í + og - í - sem lætur það snúast í eina átt og - í + og + í - sem snýr því í hina áttina
 * 4. Transistor getur annað hvort verið aplifier eða switch
 * 5. PNP transistor kveikir á sér þegar það er enginn straumur við grunn transistorin og NPN kveikir á sér þegar það er straumur við grunnin
+2. [Tinkercad]( https://www.tinkercad.com/things/7QZ0F0O3T2f )
 3. Spurningar
 * 1. Það þarf ekki til að keyra motor en það er til þess að stjórna hraðanum
 * 2. Svo að motorin springur ekki
