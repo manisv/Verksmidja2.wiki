@@ -9,6 +9,7 @@
 
 
 3.2
+1. [Video](https://drive.google.com/file/d/1R-rRs5_i_d9HsqnRRzMNZ2zumAWMrnbp/view)
 1. Spurningar
 * 1. Hreyfing skref mótorsins er stigvaxandi og feedback control á dc motor er hraðari en á skref mótor
 * 2. Servo motor er með 3 víra sem fara í Power, Ground og control en dc motor fer í Power og Ground
