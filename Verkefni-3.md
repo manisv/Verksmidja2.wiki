@@ -2,7 +2,9 @@
 1. Spurningar
 * 1. character lcd er gott til þess að display-a texta og litlar myndir en graphical er gott að display-a teikningar
 * 2. leyfir notandanum að skipta á milli instruction mode eða the character mode
-* 3. þú getur birt 1602 stafi 
+* 3. x
+* 4. þú getur birt 1602 stafi 
+* 5. x
 2. [Kóði](https://github.com/manisv/Verksmidja2/blob/master/Lcd.ino)
 
 
