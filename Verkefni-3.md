@@ -16,7 +16,7 @@
 2. Svo að motorin springur ekki
 
 3.3
-1. það er notað til þess að keya inductive loads eins og relays, solenoids, DC og bipolar stepping mótora
+1. það er notað til þess að keyra inductive loads eins og relays, solenoids, DC og bipolar stepping mótora
 2. D í L293D þýðir að það er me innra diode í því en L293 er ekki með D sem þýðir að það þarf diode
 
 1. Brushed DC Motor eru notaðir í leikföngum og sem síma buzzers vegna þess að þeir eru léttir, kosta ekki mikið og gera hljóð
