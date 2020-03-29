@@ -19,7 +19,8 @@
 * 2. Svo að motorin springur ekki
 
 3.3
-1. spurningar
+1. [Tinkercad]( https://www.tinkercad.com/things/aEhdaWmsl13 )
+2. spurningar
 * 1. það er notað til þess að keyra inductive loads eins og relays, solenoids, DC og bipolar stepping mótora
 * 2. D í L293D þýðir að það er me innra diode í því en L293 er ekki með D sem þýðir að það þarf diode
 3. spurningar
